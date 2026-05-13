@@ -1,0 +1,260 @@
+/* nav a{
+    margin-right: auto;
+    
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+    justify-content: space-between;
+}
+ .login-page{
+            height: 100vh;
+
+            display: flex;
+            padding: 15px;
+
+           
+
+            justify-content: flex-end;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-box{
+            background-color: white;
+
+            width: 350px;
+            padding: 30px;
+
+            border-radius: 10px;
+
+            box-shadow: 0px 0px 10px gray;
+
+            text-align: center;
+        }
+
+        .login-box h2{
+            color: #003366;
+            margin-bottom: 20px;
+        }
+
+        .login-box input{
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            margin-bottom: 15px;
+
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        .login-box button{
+            width: 100%;
+            padding: 10px;
+
+            background-color: #003366;
+            color: white;
+
+            border: none;
+            border-radius: 5px;
+
+            font-size: 16px;
+
+            cursor: pointer;
+        }
+
+        .login-box button:hover{
+            background-color: #0055aa;
+        } */
+
+        /* body{
+            margin: 0;
+            font-family: Arial, sans-serif;
+            justify-content: flex-end;
+        }
+
+        nav{
+            background-color: #003366;
+            padding: 15px;
+
+            display: flex;
+
+            justify-content: flex-end;
+        }
+
+        nav a{
+            color: white;
+            text-decoration: none;
+
+            margin-left: 25px;
+
+            font-size: 18px;
+            justify-content: flex-end;
+            text-align: end;
+        }
+
+        nav a:hover{
+            color: yellow;
+        } */
+
+        /* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+} */
+/* 
+body{
+    background-color: #eaeaea;
+} */
+
+/* Navbar */
+/* .navbar{ */
+    /* width: 100%;
+    height: 80px;
+    background-color:maroon;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 60px; */
+    /* display: flex; */
+  /* justify-content: space-between;  ✅ Logo LEFT, Links RIGHT
+  align-items: center;
+  padding: 15px 30px;
+  background-color: maroon;
+} */
+
+/* Logo */
+
+
+/* Menu */
+/* .menu{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    
+}
+
+.menu li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+} */
+
+/* Login Button */
+/* .btn{
+    padding: 10px 28px;
+    background: white; */
+    /* border: 2px solid white; */
+    /* color: white;
+    font-size: 15px;
+    border-radius:3px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background: white;
+   
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #e5e5e5;
+    justify-content: center;
+    align-items: start;
+    
+}
+
+/* Navbar */
+
+.navbar{
+    width: 100%;
+    height: 85px;
+
+    background-color: pink;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+/* Logo */
+
+.logo{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Nav Links */
+
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Login Button */
+
+.login-btn{
+    padding: 12px 35px;
+
+    background: transparent;
+    color: white;
+
+    border: 2px solid white;
+    border-radius: 6px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.login-btn:hover{
+    background-color: white;
+    color:pink;
+}
+
+.card-section{
+
+    width: 90%;
+
+    margin: 40px auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+/* 
+        .image-section img{
+            width: 100%;
+            height: 100vh;
+            object-fit: cover;
+            padding-top: 50%S;
+        } */
+/* Card */

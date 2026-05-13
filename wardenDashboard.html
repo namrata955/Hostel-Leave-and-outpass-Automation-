@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hostel Outpass System</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="wardenDashboard.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Hostel Leave & Outpass System</h1>
+
+        <!-- Student Form -->
+
+        <div class="student-box">
+
+            <h2>Student Leave Form</h2>
+
+            <input type="text" id="name" placeholder="Student Name">
+
+            <input type="text" id="room" placeholder="Room Number">
+
+            <input type="text" id="parent" placeholder="Parent Phone Number">
+
+            <input type="date" id="fromDate">
+
+            <input type="date" id="toDate">
+
+            <textarea id="reason" placeholder="Reason For Leave"></textarea>
+
+            <button onclick="submitRequest()">
+                Submit Request
+            </button>
+
+            <h3 id="studentStatus"></h3>
+
+        </div>
+
+        <!-- Warden Dashboard -->
+
+        <div class="warden-box">
+
+            <h2>Warden Dashboard</h2>
+
+            <div class="request-card">
+
+                <p><strong>Name:</strong> <span id="showName"></span></p>
+
+                <p><strong>Room:</strong> <span id="showRoom"></span></p>
+
+                <p><strong>Reason:</strong> <span id="showReason"></span></p>
+
+                <p><strong>Status:</strong> <span id="showStatus">Pending</span></p>
+
+                <button class="approve"
+                    onclick="approveRequest()">
+                    Approve
+                </button>
+
+                <button class="reject"
+                    onclick="rejectRequest()">
+                    Reject
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+<script>
+
+function submitRequest(){
+
+    let name =
+    document.getElementById("name").value;
+
+    let room =
+    document.getElementById("room").value;
+
+    let reason =
+    document.getElementById("reason").value;
+
+    document.getElementById("showName")
+    .innerHTML = name;
+
+    document.getElementById("showRoom")
+    .innerHTML = room;
+
+    document.getElementById("showReason")
+    .innerHTML = reason;
+
+    document.getElementById("studentStatus")
+    .innerHTML = "Request Sent To Warden";
+
+    document.getElementById("showStatus")
+    .innerHTML = "Pending";
+}
+
+function approveRequest(){
+
+    document.getElementById("showStatus")
+    .innerHTML = "Approved";
+
+    document.getElementById("studentStatus")
+    .innerHTML =
+    "✅ Outpass Approved By Warden";
+
+    alert(
+      "SMS Sent To Parent: Your child leave is approved"
+    );
+}
+
+function rejectRequest(){
+
+    document.getElementById("showStatus")
+    .innerHTML = "Rejected";
+
+    document.getElementById("studentStatus")
+    .innerHTML =
+    "❌ Outpass Rejected By Warden";
+}
+
+</script>
+
+</body>
+</html>
